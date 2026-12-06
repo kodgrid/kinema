@@ -32,6 +32,7 @@ a{color:inherit;text-decoration:none}
 .head{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;
   gap:1.5rem;padding:18px var(--gut);border-bottom:1px solid transparent;transition:background .4s var(--ease),border-color .4s var(--ease)}
 .head.on{background:rgba(8,8,10,.86);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+.head:has(.nav.open){backdrop-filter:none;background:transparent;border-bottom-color:transparent}
 .logo{font-weight:500;letter-spacing:-.02em;font-size:1.05rem;text-transform:uppercase}
 .logo sup{font-family:var(--mono);font-size:.55rem;vertical-align:super;color:var(--volt)}
 .nav{display:flex;gap:clamp(12px,2vw,30px);align-items:center}
@@ -175,6 +176,7 @@ form{display:grid;gap:1.1rem}
 }
 @media (max-width:720px){
   .nav,.clock{display:none}
+  .menu{position:relative;z-index:60}
   .menu{display:inline-flex;background:none;border:1px solid var(--line);color:var(--paper);padding:.45rem .7rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase}
   .nav.open{display:grid;position:fixed;inset:0;background:var(--ink);align-content:center;justify-items:start;gap:1.2rem;padding:0 var(--gut);z-index:49}
   .nav.open a{font-family:var(--sans);font-size:1.9rem;text-transform:uppercase;letter-spacing:-.02em;opacity:1}
