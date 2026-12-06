@@ -2,7 +2,7 @@
 
 A loud, cinematic portfolio for a motion designer, film editor or small motion studio. Plain HTML, CSS and JavaScript: no framework, no build step, no dependencies.
 
-**Live demo:** https://kinema-4tg.pages.dev
+**Live demo:** https://kinema-9ym.pages.dev
 
 ## What it is
 
