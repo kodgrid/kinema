@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Kinema</title>
+<meta name="description" content="Commissions, briefs and availability. Studio in Neukölln, Berlin.">
+<meta property="og:title" content="Contact — Kinema">
+<meta property="og:description" content="Commissions, briefs and availability. Studio in Neukölln, Berlin.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <a class="logo" href="index.html">Kinema<sup>&reg;</sup></a>
+  <nav class="nav" id="primary-nav" aria-label="Primary"><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  <span class="clock" data-clock>BERLIN --:--</span>
+  <button class="menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+</header>
+
+<main id="main">
+
+  <section class="phead">
+    <div class="wrap rev">
+      <p class="mono">Commissions</p>
+      <h1 class="huge">Say hello</h1>
+    </div>
+  </section>
+  <section class="pad" style="padding-top:0">
+    <div class="wrap contact">
+      <div class="rev">
+        <p style="font-size:clamp(1.2rem,2vw,1.6rem);line-height:1.35;margin:0 0 1.4rem">Send the brief, the deadline and the budget range. If it is a fit, you will have an answer in two days.</p>
+        <div class="facts" style="grid-template-columns:1fr 1fr">
+          <div><span>Email</span><p>studio@kinema.film</p></div>
+          <div><span>Studio</span><p>Neuk&ouml;lln, Berlin</p></div>
+          <div><span>Booking</span><p>From March 2026</p></div>
+          <div><span>Time zone</span><p>CET / UTC+1</p></div>
+        </div>
+      </div>
+      <form class="rev" data-contact data-endpoint="MAILTO" data-mail="studio@kinema.film" novalidate>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
+        <div class="field"><label for="kind">Project type</label>
+          <select id="kind" name="kind"><option>Brand film</option><option>Music video</option><option>Title sequence</option><option>Documentary</option><option>Something else</option></select>
+        </div>
+        <div class="field"><label for="message">Brief</label><textarea id="message" name="message" placeholder="What it is, when it is needed, what it has to do."></textarea></div>
+        <div><button class="btn" type="submit">Send brief</button></div>
+        <p class="status" role="status" aria-live="polite"></p>
+        <p class="note">Opens your mail app by default. Set <code>data-endpoint</code> on the form to collect messages directly.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__cta">
+      <h2>Got something<br>that should move?</h2>
+      <a class="mail" href="contact.html">studio@kinema.film</a>
+    </div>
+    <div class="foot__grid">
+      <div><p style="margin:0;max-width:34ch;color:var(--dim);font-size:.9rem">Kinema is the motion and edit studio of Ari Solberg. Brand films, music videos, title sequences and documentary.</p></div>
+      <div><h3>Pages</h3><ul><li><a href="work.html">Work</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h3>Elsewhere</h3><ul><li><a href="#">Vimeo</a></li><li><a href="#">Instagram</a></li><li><a href="#">Behance</a></li></ul></div>
+    </div>
+    <div class="foot__base"><span>&copy; <span data-year>2026</span> Kinema</span><span>Berlin &middot; 52.52&deg; N, 13.40&deg; E</span></div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
